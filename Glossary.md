@@ -17,7 +17,7 @@ codebase or the documentation.
 - `aggregation`: An `aggregation` consists of an `aggregation-id` and a `limit`.
   The `aggregation` is the concept through which the rate limit rules are
   defined and enforced. When an incoming download request comes in from a client,
-  it contains an `aggregation-id` (eg. `shop:mg-manager`) and a
+  it contains an `aggregation-id` (eg. `shop:megastore`) and a
   `limit` (eg. `12`). This effectively instructs the downloader to only allow
   at most `12` concurrent download requests for resources with their
   `aggregation-id` set to `merchant-id:5123`.
